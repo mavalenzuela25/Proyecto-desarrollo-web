@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Center | Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="cabecera-fija">
+    <header class="encabezado">
+      <div class="contenedor encabezado__interior">
+        <a href="index.html" class="logo">Cool Center</a>
+        <nav class="menu" id="menu"></nav>
+      </div>
+    </header>
+  </div>
+
+  <main class="contenedor contacto">
+    <h1>Contacto</h1>
+    <p class="contacto__producto" id="producto-info"></p>
+
+    <form id="form-contacto" class="formulario" novalidate>
+      <label class="campo">
+        <span>Nombre</span>
+        <input type="text" id="nombre" required>
+      </label>
+
+      <label class="campo">
+        <span>Correo</span>
+        <input type="email" id="correo" required>
+      </label>
+
+      <label class="campo">
+        <span>Teléfono</span>
+        <input type="tel" id="telefono" placeholder="10 dígitos" required>
+      </label>
+
+      <label class="campo">
+        <span>Dirección</span>
+        <input type="text" id="direccion" required>
+      </label>
+
+      <label class="campo">
+        <span>Mensaje</span>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      </label>
+
+      <p class="aviso aviso--error" id="aviso-error" hidden></p>
+      <p class="aviso aviso--ok" id="aviso-ok" hidden>Tu mensaje se envió correctamente. Te responderemos pronto.</p>
+
+      <button type="submit" class="boton">Enviar mensaje</button>
+    </form>
+  </main>
+
+  <footer class="pie">
+    <p>Cool Center. Periféricos para tu setup.</p>
+  </footer>
+
+  <script src="js/contacto.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/sesion.js"></script>
+</body>
+</html>

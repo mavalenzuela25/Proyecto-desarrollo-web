@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Center | Inventario</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="cabecera-fija">
+    <header class="encabezado">
+      <div class="contenedor encabezado__interior">
+        <a href="index.html" class="logo">Cool Center</a>
+          <nav class="menu" id="menu"></nav>
+      </div>
+    </header>
+
+    <div class="contenedor barra-filtros">
+      <input type="search" id="buscador" placeholder="Buscar por nombre o marca" aria-label="Buscar producto">
+
+      <select id="filtro-categoria" aria-label="Filtrar por categoría">
+        <option value="todas">Todas las categorías</option>
+        <option value="Monitores">Monitores</option>
+        <option value="Ratones">Ratones</option>
+        <option value="Teclados">Teclados</option>
+        <option value="Audífonos">Audífonos</option>
+      </select>
+
+      <select id="orden-precio" aria-label="Ordenar por precio">
+        <option value="ninguno">Ordenar por</option>
+        <option value="mayor">Precio: de mayor a menor</option>
+        <option value="menor">Precio: de menor a mayor</option>
+      </select>
+    </div>
+  </div>
+
+  <main>
+    <section class="promociones contenedor" aria-labelledby="titulo-promos">
+      <h2 id="titulo-promos">Promociones</h2>
+      <div id="lista-promociones" class="rejilla"></div>
+    </section>
+
+    <section id="inventario" class="contenedor" aria-labelledby="titulo-inventario">
+      <h2 id="titulo-inventario">Inventario</h2>
+      <p id="resultados" class="resultados" aria-live="polite"></p>
+      <div id="lista-productos" class="rejilla"></div>
+    </section>
+  </main>
+
+  <dialog id="detalle" class="detalle">
+    <div class="detalle__contenido">
+      <button type="button" class="detalle__cerrar" aria-label="Cerrar">&times;</button>
+      <div id="detalle-cuerpo"></div>
+    </div>
+  </dialog>
+
+  <footer class="pie">
+    <p>Cool Center.</p>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/sesion.js"></script>
+</body>
+</html>

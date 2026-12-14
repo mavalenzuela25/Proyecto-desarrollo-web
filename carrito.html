@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Center | Carrito</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="cabecera-fija">
+    <header class="encabezado">
+      <div class="contenedor encabezado__interior">
+        <a href="index.html" class="logo">Cool Center</a>
+        <nav class="menu" id="menu"></nav>
+      </div>
+    </header>
+  </div>
+
+  <main class="contenedor">
+    <h1 class="carrito__titulo">Carrito</h1>
+
+    <div id="carrito-lista" class="carrito__lista"></div>
+
+    <div class="carrito__resumen">
+      <p>Total: <strong id="carrito-total">$0.00</strong></p>
+      <button type="button" id="boton-comprar" class="boton boton--comprar">Finalizar compra</button>
+      <p class="aviso aviso--ok" id="aviso-compra" hidden>Compra realizada. Gracias por tu pedido.</p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>Cool Center. Periféricos para tu setup.</p>
+  </footer>
+
+  <script src="js/db.js"></script>
+  <script src="js/sesion.js"></script>
+  <script src="js/carrito.js"></script>
+</body>
+</html>

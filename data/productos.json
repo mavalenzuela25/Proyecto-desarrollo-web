@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1, "nombre": "ASUS TUF Gaming VG27AQ", "marca": "ASUS", "categoria": "Monitores", "precio": 6499, "descuento": 15, "disponible": true,
+    "descripcion": "Monitor gamer de 27 pulgadas QHD con panel IPS y 165 Hz.",
+    "imagen": "img/monitor-asus-vg27aq.jpg",
+    "especificaciones": { "Tamaño": "27 pulgadas", "Resolución": "2560 x 1440 (QHD)", "Frecuencia": "165 Hz", "Tiempo de respuesta": "1 ms (MPRT)", "Panel": "IPS", "Sincronización": "G-Sync compatible / FreeSync Premium", "HDR": "HDR10", "Conectividad": "DisplayPort 1.2, 2x HDMI 2.0" }
+  },
+  {
+    "id": 2, "nombre": "LG 27GP850-B", "marca": "LG", "categoria": "Monitores", "precio": 7299, "descuento": 0, "disponible": true,
+    "descripcion": "Monitor QHD con panel Nano IPS y alta frecuencia para juegos.",
+    "imagen": "img/monitor-lg-27gp850.jpg",
+    "especificaciones": { "Tamaño": "27 pulgadas", "Resolución": "2560 x 1440 (QHD)", "Frecuencia": "165 Hz", "Tiempo de respuesta": "1 ms (GtG)", "Panel": "Nano IPS", "Sincronización": "FreeSync Premium", "HDR": "HDR10", "Conectividad": "DisplayPort 1.4, 2x HDMI 2.0" }
+  },
+  {
+    "id": 3, "nombre": "Samsung Odyssey G5 C27G54T", "marca": "Samsung", "categoria": "Monitores", "precio": 5999, "descuento": 10, "disponible": true,
+    "descripcion": "Monitor curvo 1000R con panel VA para una inmersión amplia.",
+    "imagen": "img/monitor-samsung-g5.jpg",
+    "especificaciones": { "Tamaño": "27 pulgadas", "Resolución": "2560 x 1440 (QHD)", "Frecuencia": "144 Hz", "Tiempo de respuesta": "1 ms (GtG)", "Panel": "VA curvo 1000R", "Sincronización": "FreeSync Premium", "HDR": "HDR10", "Conectividad": "DisplayPort 1.2, 2x HDMI 2.0" }
+  },
+  {
+    "id": 4, "nombre": "Dell S2721DGF", "marca": "Dell", "categoria": "Monitores", "precio": 6899, "descuento": 0, "disponible": true,
+    "descripcion": "Monitor QHD con panel IPS y sincronización adaptativa.",
+    "imagen": "img/monitor-dell-s2721dgf.jpg",
+    "especificaciones": { "Tamaño": "27 pulgadas", "Resolución": "2560 x 1440 (QHD)", "Frecuencia": "165 Hz", "Tiempo de respuesta": "1 ms (GtG)", "Panel": "IPS", "Sincronización": "G-Sync compatible / FreeSync Premium", "HDR": "HDR400", "Conectividad": "DisplayPort 1.4, 2x HDMI 2.0, USB-C" }
+  },
+  {
+    "id": 5, "nombre": "AOC 24G2", "marca": "AOC", "categoria": "Monitores", "precio": 3299, "descuento": 20, "disponible": true,
+    "descripcion": "Monitor Full HD de 24 pulgadas, económico y rápido.",
+    "imagen": "img/monitor-aoc-24g2.jpg",
+    "especificaciones": { "Tamaño": "24 pulgadas", "Resolución": "1920 x 1080 (Full HD)", "Frecuencia": "144 Hz", "Tiempo de respuesta": "1 ms (MPRT)", "Panel": "IPS", "Sincronización": "FreeSync Premium", "HDR": "No compatible", "Conectividad": "DisplayPort 1.2, 2x HDMI 2.0, VGA" }
+  },
+  {
+    "id": 6, "nombre": "Logitech G502 X", "marca": "Logitech", "categoria": "Ratones", "precio": 1499, "descuento": 0, "disponible": true,
+    "descripcion": "Ratón gamer con sensor HERO 25K y botones físicos personalizables.",
+    "imagen": "img/raton-logitech-g502x.jpg",
+    "especificaciones": { "Tipo de conexión": "Alámbrica USB", "Sensor": "HERO 25K", "DPI máximo": "25 600", "Botones": "13 programables", "Peso": "89 g aprox.", "Iluminación": "RGB LIGHTSYNC", "Interruptores": "LIGHTFORCE híbridos", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 7, "nombre": "Razer DeathAdder V3", "marca": "Razer", "categoria": "Ratones", "precio": 1299, "descuento": 0, "disponible": true,
+    "descripcion": "Ratón ergonómico ligero con sensor óptico de alta precisión.",
+    "imagen": "img/raton-razer-deathadder-v3.jpg",
+    "especificaciones": { "Tipo de conexión": "Alámbrica USB", "Sensor": "Focus Pro 30K", "DPI máximo": "30 000", "Botones": "8 programables", "Peso": "64 g aprox.", "Iluminación": "Chroma RGB", "Interruptores": "Ópticos de 2.ª generación", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 8, "nombre": "Logitech G Pro X Superlight 2", "marca": "Logitech", "categoria": "Ratones", "precio": 3199, "descuento": 0, "disponible": true,
+    "descripcion": "Ratón inalámbrico ultraligero usado en competencia profesional.",
+    "imagen": "img/raton-logitech-superlight2.jpg",
+    "especificaciones": { "Tipo de conexión": "Inalámbrica LIGHTSPEED", "Sensor": "HERO 2", "DPI máximo": "32 000", "Botones": "5", "Peso": "60 g aprox.", "Iluminación": "Sin iluminación", "Batería": "Hasta 95 horas aprox.", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 9, "nombre": "Razer Viper V3 Pro", "marca": "Razer", "categoria": "Ratones", "precio": 3099, "descuento": 12, "disponible": true,
+    "descripcion": "Ratón inalámbrico de competencia con diseño compacto.",
+    "imagen": "img/raton-razer-viper-v3-pro.jpg",
+    "especificaciones": { "Tipo de conexión": "Inalámbrica HyperSpeed", "Sensor": "Focus Pro 35K", "DPI máximo": "35 000", "Botones": "6", "Peso": "54 g aprox.", "Iluminación": "Sin iluminación", "Batería": "Hasta 95 horas aprox.", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 10, "nombre": "Logitech MX Master 3S", "marca": "Logitech", "categoria": "Ratones", "precio": 2199, "descuento": 0, "disponible": true,
+    "descripcion": "Ratón ergonómico de productividad con rueda MagSpeed.",
+    "imagen": "img/raton-logitech-mx-master-3s.jpg",
+    "especificaciones": { "Tipo de conexión": "Inalámbrica Bluetooth / Logi Bolt", "Sensor": "Darkfield de alta precisión", "DPI máximo": "8 000", "Botones": "7", "Peso": "141 g aprox.", "Iluminación": "Sin iluminación", "Batería": "Hasta 70 días aprox.", "Compatibilidad": "Windows, macOS, Linux, Chrome OS" }
+  },
+  {
+    "id": 11, "nombre": "Logitech G915 TKL", "marca": "Logitech", "categoria": "Teclados", "precio": 3999, "descuento": 0, "disponible": true,
+    "descripcion": "Teclado mecánico inalámbrico de perfil bajo sin teclado numérico.",
+    "imagen": "img/teclado-logitech-g915-tkl.jpg",
+    "especificaciones": { "Formato": "TKL (sin teclado numérico)", "Tipo de conexión": "Inalámbrica LIGHTSPEED / Bluetooth / USB", "Switches": "GL Tactile / Linear / Clicky", "Iluminación": "RGB LIGHTSYNC", "Perfil": "Bajo", "Teclas": "87", "Batería": "Hasta 40 horas aprox.", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 12, "nombre": "Razer BlackWidow V4", "marca": "Razer", "categoria": "Teclados", "precio": 3299, "descuento": 15, "disponible": true,
+    "descripcion": "Teclado mecánico alámbrico con interruptores táctiles y macro keys.",
+    "imagen": "img/teclado-razer-blackwidow-v4.jpg",
+    "especificaciones": { "Formato": "Completo con teclado numérico", "Tipo de conexión": "Alámbrica USB", "Switches": "Razer Green (clicky)", "Iluminación": "Chroma RGB", "Teclas": "108", "Teclas macro": "Sí, dedicadas", "Reposamuñecas": "Magnético", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 13, "nombre": "Keychron K2 V2", "marca": "Keychron", "categoria": "Teclados", "precio": 1899, "descuento": 0, "disponible": true,
+    "descripcion": "Teclado mecánico compacto 75% con soporte Bluetooth y USB-C.",
+    "imagen": "img/teclado-keychron-k2-v2.jpg",
+    "especificaciones": { "Formato": "75%", "Tipo de conexión": "Inalámbrica Bluetooth / USB-C", "Switches": "Gateron Red o Brown (intercambiables)", "Iluminación": "RGB", "Teclas": "84", "Batería": "4000 mAh", "Estructura": "Aluminio", "Compatibilidad": "Windows, macOS, Linux" }
+  },
+  {
+    "id": 14, "nombre": "HyperX Alloy Origins 60", "marca": "HyperX", "categoria": "Teclados", "precio": 1999, "descuento": 0, "disponible": true,
+    "descripcion": "Teclado mecánico 60% de aluminio, compacto y resistente.",
+    "imagen": "img/teclado-hyperx-alloy-origins60.jpg",
+    "especificaciones": { "Formato": "60%", "Tipo de conexión": "Alámbrica USB-C", "Switches": "HyperX Red (lineales)", "Iluminación": "RGB por tecla", "Teclas": "61", "Estructura": "Aluminio", "Software": "NGENUITY", "Compatibilidad": "Windows, macOS" }
+  },
+  {
+    "id": 15, "nombre": "Logitech K380", "marca": "Logitech", "categoria": "Teclados", "precio": 999, "descuento": 0, "disponible": true,
+    "descripcion": "Teclado compacto inalámbrico para conectar hasta tres dispositivos.",
+    "imagen": "img/teclado-logitech-k380.jpg",
+    "especificaciones": { "Formato": "Compacto completo", "Tipo de conexión": "Bluetooth (3 dispositivos)", "Switches": "Membrana", "Iluminación": "Sin iluminación", "Batería": "Hasta 2 años aprox. (2 pilas AAA)", "Dispositivos": "3 simultáneos", "Peso": "280 g aprox.", "Compatibilidad": "Windows, macOS, Chrome OS, Android, iOS" }
+  },
+  {
+    "id": 16, "nombre": "SteelSeries Arctis Nova 7", "marca": "SteelSeries", "categoria": "Audífonos", "precio": 4299, "descuento": 0, "disponible": true,
+    "descripcion": "Audífonos inalámbricos multiplataforma con micrófono ClearCast.",
+    "imagen": "img/audifonos-steelseries-arctis-nova7.jpg",
+    "especificaciones": { "Tipo de conexión": "Inalámbrica 2.4 GHz / Bluetooth", "Batería": "Hasta 38 horas aprox.", "Micrófono": "ClearCast retráctil", "Audio": "Sonido envolvente 7.1 (software)", "Compatibilidad": "PC, PlayStation, Nintendo Switch, móvil", "Controladores": "40 mm", "Peso": "338 g aprox.", "Cancelación de ruido del micrófono": "Sí" }
+  },
+  {
+    "id": 17, "nombre": "HyperX Cloud II", "marca": "HyperX", "categoria": "Audífonos", "precio": 1799, "descuento": 25, "disponible": true,
+    "descripcion": "Audífonos gamer alámbricos con sonido envolvente virtual 7.1.",
+    "imagen": "img/audifonos-hyperx-cloud2.jpg",
+    "especificaciones": { "Tipo de conexión": "Alámbrica 3.5 mm / USB (adaptador)", "Controladores": "53 mm", "Audio": "Sonido envolvente virtual 7.1", "Micrófono": "Desmontable con cancelación de ruido", "Diseño": "Cerrado, cojines de espuma viscoelástica", "Peso": "309 g aprox.", "Cable": "Desmontable", "Compatibilidad": "PC, PS4/PS5, Xbox, Switch, móvil" }
+  },
+  {
+    "id": 18, "nombre": "Razer Kraken V4", "marca": "Razer", "categoria": "Audífonos", "precio": 2899, "descuento": 0, "disponible": true,
+    "descripcion": "Audífonos alámbricos con controles y sonido THX Spatial Audio.",
+    "imagen": "img/audifonos-razer-kraken-v4.jpg",
+    "especificaciones": { "Tipo de conexión": "Alámbrica USB", "Controladores": "50 mm", "Audio": "THX Spatial Audio", "Micrófono": "Retráctil, cancelación de ruido", "Iluminación": "Chroma RGB", "Controles": "Panel en el cable", "Peso": "310 g aprox.", "Compatibilidad": "Windows, macOS, PS5, Xbox" }
+  },
+  {
+    "id": 19, "nombre": "Logitech G435", "marca": "Logitech", "categoria": "Audífonos", "precio": 1299, "descuento": 0, "disponible": true,
+    "descripcion": "Audífonos ultraligeros inalámbricos para jugar y usar en móvil.",
+    "imagen": "img/audifonos-logitech-g435.jpg",
+    "especificaciones": { "Tipo de conexión": "Inalámbrica LIGHTSPEED / Bluetooth", "Batería": "Hasta 18 horas aprox.", "Controladores": "40 mm", "Micrófono": "Integrado (beamforming)", "Peso": "165 g aprox.", "Diseño": "Abierto/semiabierto, plegable", "Compatibilidad": "PC, móvil, consolas con adaptador", "Carga": "USB-C" }
+  },
+  {
+    "id": 20, "nombre": "Sony WH-CH520", "marca": "Sony", "categoria": " ", "precio": 999, "descuento": 0, "disponible": true,
+    "descripcion": "Audífonos Bluetooth on-ear con gran autonomía de batería.",
+    "imagen": "img/audifonos-sony-wh-ch520.jpg",
+    "especificaciones": { "Tipo de conexión": "Inalámbrica Bluetooth", "Batería": "Hasta 50 horas aprox.", "Controladores": "30 mm", "Micrófono": "Integrado", "Peso": "148 g aprox.", "Diseño": "On-ear plegable", "Carga rápida": "Sí (10 min ≈ 60 min de uso)", "Compatibilidad": "Bluetooth multipunto" }
+  }
+]
